@@ -150,4 +150,4 @@ This project demonstrates how SQL and Python can be combined to analyze transact
 
 ---
 
-If you like the EDA don't forget to give it a star⭐
+⭐ If you found this project useful, consider giving it a Star on GitHub!
